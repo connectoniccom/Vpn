@@ -1,0 +1,5 @@
+{
+  "name": "AM Tunnel Lite Web",
+  "description": "A high-performance VPN and tunneling client simulator with server selection, protocol tweaks, and real-time connection monitoring.",
+  "requestFramePermissions": []
+}
